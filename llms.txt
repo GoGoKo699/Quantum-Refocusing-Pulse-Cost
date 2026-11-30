@@ -1,0 +1,15 @@
+# Quantum Refocusing Pulse Cost
+
+> Native parallel ZZ gate layers with static unwanted ZZ couplings. A timing-independent converse meets an explicit Walsh or Kerdock pulse compiler in the stated ideal-control precision range.
+
+- [Project README](README.md): result, pulse circuit, resource accounting and navigation.
+- [Scientific account](science/README.md): proof dependencies and reading order.
+- [Model](science/model.md): deterministic scheduling, fixed target couplings, single-edge weak response and gate error.
+- [Pulse-count converse](science/pulse-converse.md): local operator paths, cross moments, random shifted projection, and the physical pulse bound.
+- [Compiler](science/compiler.md): exact Walsh and approximate Kerdock schedules, frame restoration and residual error.
+- [Finite-width controls](science/finite-width.md): transverse control-area lower bound and separate finite-duration simulation error.
+- [Related work](references/RELATED_WORK.md): what is inherited and where the resource claim differs.
+- [Verification](verification/README.md): deterministic examples and exact finite checks.
+- [Learning route](learning/README.md): prerequisite map, Watrous bridge and thirty project milestones.
+
+Count addressed local pulses, including closing pulses, and charge simultaneous flips separately. The arbitrary-rotation approximate converse uses single-edge weak-coupling response; the sign schedules satisfy a finite-amplitude exact coefficient guarantee. A per-edge bound is not an extensive-error bound without accounting for coupling norms.
