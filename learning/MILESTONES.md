@@ -1,6 +1,6 @@
 # Project understanding map
 
-The first 12 milestones develop the physical model and the mathematical tools used to measure, construct, and bound refocusing schedules. The next 18 separate two roles of a schedule: its rows control residual interactions, while their changes determine local pulse cost. They connect the resulting compiler and converse to channel error and finite-duration control.
+The first 12 milestones develop the physical model and the mathematical tools used to measure, construct, and bound refocusing schedules. The next 18 distinguish the effect of sign rows on residual interactions from the cost of changing signs. They connect the compiler and converse to channel error, finite-duration control, and gate synthesis from calibration data.
 
 Each milestone names prerequisites, gives one understanding target, and asks for an application of it. The [Watrous bridge](ANCHOR_BRIDGE.md) maps the relevant mathematical and quantum-information foundations to the milestones. The linked scientific sources give the precise statements.
 
@@ -146,7 +146,9 @@ Each milestone names prerequisites, gives one understanding target, and asks for
 
 **Test.** Why can one flip a coordinate on which two labels differ to pair terms of opposite sign in their overlap sum?
 
-**Source.** [Compiler](../science/compiler.md).
+**Extension.** Repeat the same within-slot attenuation pattern in each Walsh slot. What happens to a cross-pair overlap if the within-slot attenuation changes from slot to slot?
+
+**Source.** [Compiler](../science/compiler.md), [calibrated gate analysis](../science/calibrated-gates.md).
 
 ### M15 Approximate schedules and orthogonal families
 
@@ -246,7 +248,9 @@ Each milestone names prerequisites, gives one understanding target, and asks for
 
 **Test.** Which guarantee changes linearly with duration for small residual phases, and which quadratic bound follows from the variance?
 
-**Source.** [Model](../science/model.md), [Watrous bridge](ANCHOR_BRIDGE.md).
+**Extension.** Give each of $`r`$ disjoint target gates the same angle error $`a`$ with $`r|a|<\pi/2`$. Form the relative eigenphases of the tensor product and compute its half-diamond distance from the ideal layer.
+
+**Source.** [Model](../science/model.md), [Watrous bridge](ANCHOR_BRIDGE.md), [calibrated gate analysis](../science/calibrated-gates.md).
 
 ### M25 The pulse scaling and its two regimes
 
@@ -306,4 +310,6 @@ Each milestone names prerequisites, gives one understanding target, and asks for
 
 **Test.** For a new matching device with known coupling bounds and nonzero pulse widths, what would you report to show both that the ideal sign schedule satisfies the theorem and what error the finite-width execution can incur?
 
-**Source.** [Scientific account](../science/README.md), [compiler](../science/compiler.md), [verifier guide](../verification/README.md).
+**Extension.** An estimate of a native pair strength has root-mean-square error proportional to $`N^{-1/2}`$. Compare the shot cost if the resulting angle error is linear in this estimation error with the cost when it is quadratic. Use one error tolerance for the full $`r`$-pair layer and charge the native time of every composite stage.
+
+**Source.** [Scientific account](../science/README.md), [compiler](../science/compiler.md), [verifier guide](../verification/README.md), [calibrated gate analysis](../science/calibrated-gates.md), [fixed-time sample complexity](https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/9677284c6cc5193665ea01cd640c4fdfa1c46743/science/sample-complexity.md).
