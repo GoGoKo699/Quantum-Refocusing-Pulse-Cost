@@ -9,7 +9,7 @@ Conjugating $`Z_i`$ by the accumulated $`X`$ pulses multiplies it by the current
 ```math
 \begin{aligned}
 U_\star^\dagger U(T;J)&=e^{-iTH_{\mathrm{err}}},\\
-H_{\mathrm{err}}&=\sum_{i<j:\,b(i)\ne b(j)}J_{ij}C_{b(i)b(j)}Z_iZ_j,\\
+H_{\mathrm{err}}&=\sum_{i\lt j:\,b(i)\ne b(j)}J_{ij}C_{b(i)b(j)}Z_iZ_j,\\
 C_{bc}&=\frac{1}{D}\sum_{\ell=1}^D f_b(\ell)f_c(\ell).
 \end{aligned}
 ```
@@ -22,22 +22,22 @@ Let $`D=2^{\lceil\log_2 r\rceil}`$. Index the windows by $`x\in\mathbb F_2^{\log
 
 For each $`D=4^k`$ with $`k\ge1`$, the construction below gives $`D^2/2`$ rows of length $`D`$, with mutual absolute correlation at most $`D^{-1/2}`$. It uses the real Kerdock construction from coding theory.
 
-Let $`F=\mathrm{GF}(2^{2k-1})`$ and let $`\operatorname{Tr}:F\to\mathbb F_2`$ be its field trace. Put $`V=F\oplus\mathbb F_2`$, a binary vector space of dimension $`2k`$. For $`a\in F`$ and $`u=(x,s),v=(y,t)\in V`$, define the bilinear form
+Let $`F=\mathrm{GF}(2^{2k-1})`$ and let $`\mathrm{Tr}:F\to\mathbb F_2`$ be its field trace. Put $`V=F\oplus\mathbb F_2`$, a binary vector space of dimension $`2k`$. For $`a\in F`$ and $`u=(x,s),v=(y,t)\in V`$, define the bilinear form
 
 ```math
-B_a(u,v)=\operatorname{Tr}(a^2xy)+\operatorname{Tr}(ax)\operatorname{Tr}(ay)
-         +s\operatorname{Tr}(ay)+t\operatorname{Tr}(ax).
+B_a(u,v)=\mathrm{Tr}(a^2xy)+\mathrm{Tr}(ax)\mathrm{Tr}(ay)
+         +s\mathrm{Tr}(ay)+t\mathrm{Tr}(ax).
 ```
 
-This form is alternating because $`\operatorname{Tr}(z^2)=\operatorname{Tr}(z)`$. For distinct $`a,b`$ the difference $`B_a+B_b`$ is nondegenerate. To see this, put $`c=a+b`$ and take a vector $`(x,s)`$ in its kernel. Testing against $`(0,1)`$ gives $`\operatorname{Tr}(cx)=0`$, hence $`\operatorname{Tr}(ax)=\operatorname{Tr}(bx)`$. Write this common value as $`\ell`$. Testing against $`(y,0)`$ for all $`y`$ then gives
+This form is alternating because $`\mathrm{Tr}(z^2)=\mathrm{Tr}(z)`$. For distinct $`a,b`$ the difference $`B_a+B_b`$ is nondegenerate. To see this, put $`c=a+b`$ and take a vector $`(x,s)`$ in its kernel. Testing against $`(0,1)`$ gives $`\mathrm{Tr}(cx)=0`$, hence $`\mathrm{Tr}(ax)=\mathrm{Tr}(bx)`$. Write this common value as $`\ell`$. Testing against $`(y,0)`$ for all $`y`$ then gives
 
 ```math
-0=\operatorname{Tr}\!\left([c^2x+(\ell+s)c]y\right)\quad\forall y\in F.
+0=\mathrm{Tr}\!\left([c^2x+(\ell+s)c]y\right)\quad\forall y\in F.
 ```
 
-The trace pairing is nondegenerate, so $`cx=\ell+s\in\mathbb F_2`$. The field extension degree is odd, and thus $`\operatorname{Tr}`$ is the identity on $`\mathbb F_2`$. Since $`\operatorname{Tr}(cx)=0`$, this forces $`x=0`$ and $`s=0`$.
+The trace pairing is nondegenerate, so $`cx=\ell+s\in\mathbb F_2`$. The field extension degree is odd, and thus $`\mathrm{Tr}`$ is the identity on $`\mathbb F_2`$. Since $`\mathrm{Tr}(cx)=0`$, this forces $`x=0`$ and $`s=0`$.
 
-In any coordinate basis $`(e_j)`$ of $`V`$, form the quadratic refinement $`Q_a(z)=\sum_{i<j}B_a(e_i,e_j)z_i z_j`$. Its polar form is $`B_a`$. For every linear functional $`\beta\in V^*`$, use the sign row
+In any coordinate basis $`(e_j)`$ of $`V`$, form the quadratic refinement $`Q_a(z)=\sum_{i\lt j}B_a(e_i,e_j)z_i z_j`$. Its polar form is $`B_a`$. For every linear functional $`\beta\in V^*`$, use the sign row
 
 ```math
 f_{a,\beta}(z)=(-1)^{Q_a(z)+\beta(z)},\qquad z\in V.

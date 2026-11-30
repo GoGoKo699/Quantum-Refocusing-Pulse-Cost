@@ -15,7 +15,7 @@ The educational anchor is John Watrous, *The Theory of Quantum Information* (Cam
 | Watrous notation or convention | Project notation or convention |
 | --- | --- |
 | The adjoint $`A^*`$ | $`A^\dagger`$ |
-| Frobenius norm $`\lVert A\rVert_2=\sqrt{\operatorname{Tr}(A^\dagger A)}`$ | On a $`d`$-dimensional register, the converse uses $`\lVert A\rVert_{\mathrm{HS},\mathrm{n}}=d^{-1/2}\lVert A\rVert_2`$. Pauli strings then have unit norm and normalized norms multiply across tensor factors. |
+| Frobenius norm $`\lVert A\rVert_2=\sqrt{\mathrm{Tr}(A^\dagger A)}`$ | On a $`d`$-dimensional register, the converse uses $`\lVert A\rVert_{\mathrm{HS},\mathrm{n}}=d^{-1/2}\lVert A\rVert_2`$. Pauli strings then have unit norm and normalized norms multiply across tensor factors. |
 | Choi operator $`J(\Phi)`$ | The Choi **state** is $`J(\Phi)/d`$, using a normalized maximally entangled input on two $`d`$-dimensional registers. |
 | Fidelity of two pure states as the modulus of their overlap | Entanglement fidelity relative to the ideal unitary is the **squared** overlap of the ideal and actual pure Choi states. |
 | Completely bounded trace norm $`\lvert\!\lvert\!\lvert\Phi\rvert\!\rvert\!\rvert_1`$ | $`\lVert\Phi\rVert_\diamond`$. The reported distance between channels includes a factor of $`1/2`$. |
@@ -36,6 +36,6 @@ The textbook supplies the operator identities and norm conventions used at these
 
 ## Interpret final error
 
-For a diagonal residual unitary $`V`$ on a register of dimension $`d`$, the Choi overlap with the identity channel is $`\operatorname{Tr}(V)/d`$. Its squared modulus measures entanglement fidelity. The half-diamond distance instead concerns the best distinguishability over all inputs, including a reference system. Both quantities can be computed or bounded after choosing coupling weights and a cycle duration. The per-edge design parameter alone controls a fractional residual on each edge.
+For a diagonal residual unitary $`V`$ on a register of dimension $`d`$, the Choi overlap with the identity channel is $`\mathrm{Tr}(V)/d`$. Its squared modulus measures entanglement fidelity. The half-diamond distance instead concerns the best distinguishability over all inputs, including a reference system. Both quantities can be computed or bounded after choosing coupling weights and a cycle duration. The per-edge design parameter alone controls a fractional residual on each edge.
 
 Continue with the [milestone map](MILESTONES.md), the [worked four-qubit schedule](README.md#one-layer-on-four-qubits), or the [scientific account](../science/README.md).

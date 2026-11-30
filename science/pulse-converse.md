@@ -8,7 +8,7 @@ Let $`U^0(t)=\bigotimes_b U_b^0(t)`$ denote the propagator with all spectator co
 A_i(s)=U_b^0(Ts)^\dagger Z_i U_b^0(Ts).
 ```
 
-Use the real Hilbert space of traceless Hermitian operators on pair $`b`$ with inner product $`\langle A,B\rangle=\operatorname{tr}(AB)/4`$. Each $`A_i(s)`$ has norm one. During free evolution, the laboratory-frame pair Hamiltonian commutes with $`Z_i`$. A pulse on the partner of $`i`$ also commutes with $`Z_i`$. Since both operations multiply $`U_b^0`$ on the left, each leaves $`A_i`$ unchanged. An addressed pulse on $`i`$ can change $`A_i`$. The endpoint closes because the target pair propagator commutes with $`Z_i`$. Pulses at either endpoint contribute to the total available jump count on the time circle.
+Use the real Hilbert space of traceless Hermitian operators on pair $`b`$ with inner product $`\langle A,B\rangle=\mathrm{tr}(AB)/4`$. Each $`A_i(s)`$ has norm one. During free evolution, the laboratory-frame pair Hamiltonian commutes with $`Z_i`$. A pulse on the partner of $`i`$ also commutes with $`Z_i`$. Since both operations multiply $`U_b^0`$ on the left, each leaves $`A_i`$ unchanged. An addressed pulse on $`i`$ can change $`A_i`$. The endpoint closes because the target pair propagator commutes with $`Z_i`$. Pulses at either endpoint contribute to the total available jump count on the time circle.
 
 Differentiating the propagator at zero spectators gives the response on a cross-pair edge
 
@@ -29,10 +29,10 @@ Q=\sum_{i\in S}\sum_a |f_{i,a}\rangle\langle f_{i,a}|.
 The trace equals $`r`$, since every operator path has pointwise unit norm. For distinct selected sites, the squared sum of their coordinate overlaps is $`\|M_{ij}\|_{\mathrm{HS},\mathrm{n}}^2`$. For the same site, the sum is at most one because that site's covariance is a positive matrix of trace one. Consequently
 
 ```math
-\operatorname{tr}(Q^2)\le r\bigl[1+(r-1)\epsilon^2\bigr].
+\mathrm{tr}(Q^2)\le r\bigl[1+(r-1)\epsilon^2\bigr].
 ```
 
-Let $`\Pi_m`$ project onto step functions on $`m`$ equal cells of the time circle. Then $`\operatorname{tr}(\Pi_m Q)\le\sqrt{m\operatorname{tr}(Q^2)}`$ by Hilbert–Schmidt Cauchy–Schwarz. At $`\epsilon=0`$, the coordinate subspaces of distinct sites are orthogonal and the positive operator from one site has operator norm at most its trace of one. Thus $`Q\le I`$ and the sharper bound is $`\operatorname{tr}(\Pi_mQ)\le m`$.
+Let $`\Pi_m`$ project onto step functions on $`m`$ equal cells of the time circle. Then $`\mathrm{tr}(\Pi_m Q)\le\sqrt{m\mathrm{tr}(Q^2)}`$ by Hilbert–Schmidt Cauchy–Schwarz. At $`\epsilon=0`$, the coordinate subspaces of distinct sites are orthogonal and the positive operator from one site has operator norm at most its trace of one. Thus $`Q\le I`$ and the sharper bound is $`\mathrm{tr}(\Pi_mQ)\le m`$.
 
 Consider one vector-valued unit path $`A`$ and one cell $`I=[a,a+h]`$, with $`h=1/m`$. Write $`\bar A_I`$ for its cell mean. The mean-squared projection loss on the cell has the exact identity
 

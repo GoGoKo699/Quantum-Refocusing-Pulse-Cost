@@ -8,7 +8,7 @@ Partition $`2r`$ qubits into $`r\ge 2`$ designated pairs. Write $`b(i)`$ for the
 \begin{aligned}
 H(J)&=H_0+H_{\mathrm{s}}(J),\\
 H_0&=\sum_{b=1}^r K_bZ_{b,0}Z_{b,1},\\
-H_{\mathrm{s}}(J)&=\sum_{i<j:\,b(i)\ne b(j)}J_{ij}Z_iZ_j.
+H_{\mathrm{s}}(J)&=\sum_{i\lt j:\,b(i)\ne b(j)}J_{ij}Z_iZ_j.
 \end{aligned}
 ```
 
@@ -25,7 +25,7 @@ M_{ij}=\frac{i}{T}U(T;0)^\dagger
 \left.\frac{\partial U(T;\lambda e_{ij})}{\partial\lambda}\right|_{\lambda=0}.
 ```
 
-We measure the generator with the normalized Hilbert–Schmidt norm $`\|A\|_{\mathrm{HS},\mathrm{n}}=(\operatorname{tr}(A^\dagger A)/d)^{1/2}`$ in dimension $`d`$. The per-edge requirement is $`\max_{ij}\|M_{ij}\|_{\mathrm{HS},\mathrm{n}}\le\epsilon`$. Exact cancellation for every admissible spectator vector implies zero response. The proof of the converse uses only this first-order necessary condition.
+We measure the generator with the normalized Hilbert–Schmidt norm $`\|A\|_{\mathrm{HS},\mathrm{n}}=(\mathrm{tr}(A^\dagger A)/d)^{1/2}`$ in dimension $`d`$. The per-edge requirement is $`\max_{ij}\|M_{ij}\|_{\mathrm{HS},\mathrm{n}}\le\epsilon`$. Exact cancellation for every admissible spectator vector implies zero response. The proof of the converse uses only this first-order necessary condition.
 
 For the compiled $`X`$ schedules, $`M_{ij}=C_{ij}Z_iZ_j`$ with $`C_{ij}`$ the signed time overlap of the two control patterns. Every drift term stays diagonal in the toggling frame. The same $`C_{ij}`$ therefore controls the exact residual at any spectator strength, including when several spectator edges are present simultaneously. For general local controls, the response bound concerns the derivative at zero spectators.
 
