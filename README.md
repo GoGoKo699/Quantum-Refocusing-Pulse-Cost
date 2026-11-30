@@ -35,9 +35,13 @@ The tolerance controls each coefficient, so the aggregate error still depends on
 
 See the [scientific overview](science/README.md) and [related work](references/RELATED_WORK.md) for the relationship to selective recoupling, chromatic dynamical decoupling, and parallel trapped-ion gates.
 
+## Program independent ZZ angles
+
+The sister project [Single-Time-Ising-Calibration](https://github.com/GoGoKo699/Single-Time-Ising-Calibration) estimates the native pair strengths from repeated preparations at one calibration duration. The [calibrated gate compiler](science/calibrated-gates.md) uses those estimates to choose an angle for each pair and cancels the spectator interactions in each refocused stage. Its resource account compares the calibration shots needed for one global half-diamond tolerance across short-duration arbitrary-axis controls and longer composite controls.
+
 ## Verify and learn
 
-Run `python3 verification/verify.py` from the repository root. The [verification guide](verification/README.md) explains the finite checks and how to compile a schedule. The [learning route](learning/README.md) connects the proof and circuit to John Watrous's *The Theory of Quantum Information* through [30 milestones](learning/MILESTONES.md).
+Run `python3 verification/verify.py` for the refocusing checks and `python3 verification/verify_calibrated_gates.py` for the calibrated compiler checks. The [verification guide](verification/README.md) also shows how to compile a schedule. The [learning route](learning/README.md) connects the proofs and circuits to John Watrous's *The Theory of Quantum Information* through [30 milestones](learning/MILESTONES.md).
 
 ## Purpose and contact
 

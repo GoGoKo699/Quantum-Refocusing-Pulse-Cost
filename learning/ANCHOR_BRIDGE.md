@@ -9,6 +9,7 @@ The educational anchor is John Watrous, *The Theory of Quantum Information* (Cam
 | M01–M05 and M09–M11, operators, norms, and projections | [Sections 1.1.2–1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) | Tensor products, adjoints, orthogonal projections, and the Hilbert–Schmidt inner product supply the language for toggled observables and the pulse converse. |
 | M01, M07, and M24, input states and the unitary channel | [Sections 2.1.2–2.1.3 and 2.2.1–2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | The layer acts on density operators and may act on part of a larger register. The Choi representation describes the channel by its action on a bipartite input. |
 | M08 and M24, final fidelity and operational error | [Sections 3.2.1 and 3.3.1–3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Pure-state fidelity supplies the overlap calculation. The completely bounded trace norm supplies the operational channel distance. |
+| M24 and M30, calibration copies and product-layer error | [Sections 3.1.1, 3.2.1, and 3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Binary state discrimination limits what the fixed-time copies reveal. The unitary-channel distance links the accumulated eigenphase spread to one operational error for the full layer. |
 
 ## Translate the notation
 
@@ -37,5 +38,11 @@ The textbook supplies the operator identities and norm conventions used at these
 ## Interpret final error
 
 For a diagonal residual unitary $`V`$ on a register of dimension $`d`$, the Choi overlap with the identity channel is $`\mathrm{Tr}(V)/d`$. Its squared modulus measures entanglement fidelity. The half-diamond distance instead concerns the best distinguishability over all inputs, including a reference system. Both quantities can be computed or bounded after choosing coupling weights and a cycle duration. The per-edge design parameter alone controls a fractional residual on each edge.
+
+## Connect calibration copies to gate error
+
+Keep the calibration duration and the native synthesis duration separate. For one isolated pair with two candidate couplings $`k_0\pm h`$, the overlap of the two calibration states from one preparation at duration $`t_{\mathrm{cal}}`$ is $`|\cos(2t_{\mathrm{cal}}h)|`$. Taking $`N`$ copies raises this overlap to the $`N`$th power. Watrous's binary discrimination result then bounds the accuracy of each recovered coupling label, including for a measurement on all the copies.
+
+In the gate layer, the relative unitaries of disjoint pairs have eigenvalues that multiply. If the resulting spectrum lies in an arc shorter than a semicircle, the individual angular widths add. This explains why one global channel tolerance limits the total pair error. The [calibrated gate analysis](../science/calibrated-gates.md) connects that accumulation to calibration precision and shows how first-order insensitivity to a coupling error changes the required precision. For the readout derivation and its original copy model, see [Ramsey inversion](https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/9677284c6cc5193665ea01cd640c4fdfa1c46743/science/model.md) and [sample complexity](https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/9677284c6cc5193665ea01cd640c4fdfa1c46743/science/sample-complexity.md).
 
 Continue with the [milestone map](MILESTONES.md), the [worked four-qubit schedule](README.md#one-layer-on-four-qubits), or the [scientific account](../science/README.md).
